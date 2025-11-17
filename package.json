@@ -1,0 +1,12 @@
+{
+  "name": "mern-logger-app",
+  "description": "Root package for running both frontend and backend.",
+  "scripts": {
+    "server": "npm start --prefix server",
+    "client": "npm run dev --prefix client",
+    "all": "concurrently \"npm run server\" \"npm run client\""
+  },
+  "devDependencies": {
+    "concurrently": "^9.2.1"
+  }
+}
